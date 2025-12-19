@@ -56,33 +56,3 @@ Relação preço × proximidade da praia.
 Identificação de regiões com maior concentração de imóveis de alto valor.
 
 Visualização interativa dos preços por bairros/zones do Rio de Janeiro.
-
-# ⚙️ Como Executar o Projeto
-
-Clone este repositório:
-
-git clone https://github.com/usuario/projeto-georreferenciamento-rj.git
-cd projeto-georreferenciamento-rj
-
-
-Crie e ative um ambiente virtual (opcional, mas recomendado):
-
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate     # Windows
-
-
-Instale as dependências:
-
-pip install -r requirements.txt
-
-
-Execute os notebooks na pasta /notebooks para reproduzir as análises.
-
-# 📌 Estrutura do Projeto
-📂 projeto-georreferenciamento-rj
-│── 📂 data/                # Bases de dados (shapefiles, csv, geojson, etc.)
-│── 📂 notebooks/           # Notebooks Jupyter com análises passo a passo
-│── 📂 outputs/             # Mapas gerados e visualizações
-│── requirements.txt        # Dependências do projeto
-│── README.md               # Documentação
